@@ -1,0 +1,15 @@
+{
+    "name": "cieplo-zimno-server",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "node --watch index.js",
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@xenova/transformers": "^2.0.1",
+        "express": "^4.19.2",
+        "sql.js": "^1.13.0"
+    }
+}
